@@ -135,7 +135,7 @@ Over time, I plan to keep this GitHub updated with:
 ## Connect
 
 - GitHub: [@crwnctl](https://github.com/crwnctl)
-- LinkedIn: [@Nathan Serre](www.linkedin.com/in/nathan-serre-210a4b389)
+- LinkedIn: [@Nathan Serre](https://www.linkedin.com/in/nathan-serre-210a4b389)
 
 ---
 
