@@ -7,6 +7,8 @@
   <a href="https://github.com/crwnctl">GitHub</a>
   •
   <a href="https://www.linkedin.com/">LinkedIn</a>
+  •
+  <a href="https://www.nserre.com">Portfolio</a>
 </p>
 
 ---
