@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Nate Serre, crwnctl. Blue team SOC by day. Working toward red team. CompTIA Security+.">
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.name{font-size:52px;font-weight:700;fill:#f4f4f5}.tag{font-size:20px;fill:#e11d48;letter-spacing:6px}.line{font-size:30px;fill:#a1a1aa}
+.bar{animation:sweep 6s ease-in-out infinite alternate}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(660px)}}
+@keyframes t0{0%{width:0}0.00%{width:0;animation-timing-function:steps(20)}14.00%{width:360.0px}30.33%{width:360.0px}30.43%{width:0}100%{width:0}}#r0{animation:t0 12s linear infinite}@keyframes t1{0%{width:0}33.33%{width:0;animation-timing-function:steps(23)}47.33%{width:414.0px}63.67%{width:414.0px}63.77%{width:0}100%{width:0}}#r1{animation:t1 12s linear infinite}@keyframes t2{0%{width:0}66.67%{width:0;animation-timing-function:steps(17)}80.67%{width:306.0px}97.00%{width:306.0px}97.10%{width:0}100%{width:0}}#r2{animation:t2 12s linear infinite}
+@media (prefers-reduced-motion:reduce){.bar,#r0,#r1,#r2{animation:none}#r0{width:900px}}</style>
+<rect width="900" height="240" rx="14" fill="#09090b"/>
+<rect class="bar" x="20" y="222" width="200" height="4" rx="2" fill="#be123c"/>
+<text x="450" y="52" text-anchor="middle" class="m tag">CRWNCTL</text>
+<text x="450" y="118" text-anchor="middle" class="m name">Nate Serre</text>
+<clipPath id="c0"><rect id="r0" x="270.0" y="150" height="44" width="0"/></clipPath><text clip-path="url(#c0)" x="270.0" y="180" textLength="360.0" class="m line">Blue team SOC by day</text><clipPath id="c1"><rect id="r1" x="243.0" y="150" height="44" width="0"/></clipPath><text clip-path="url(#c1)" x="243.0" y="180" textLength="414.0" class="m line">Working toward red team</text><clipPath id="c2"><rect id="r2" x="297.0" y="150" height="44" width="0"/></clipPath><text clip-path="url(#c2)" x="297.0" y="180" textLength="306.0" class="m line">CompTIA Security+</text>
+</svg>
