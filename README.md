@@ -11,6 +11,13 @@ Offensive security labs and CTFs, binary exploitation fundamentals, network and 
 ## Tools
 pwntools, gdb, radare2, nmap, Wireshark, Autopsy, Docker, Python, Bash
 
+## Practice labs
+Browser-based trainers with randomized, simulated targets and a SOC view of each run.
+
+- [Nmap Master](https://nmap-master.vercel.app): network recon
+- [ffuf Master](https://ffuf-master.vercel.app): web fuzzing
+- [NetExec Master: AD Core](https://netexec-master.vercel.app): Active Directory
+
 ## Work
 - [picoCTF 2026 writeups](https://github.com/crwnctl/picoCTF-2026-writeups) (selected, archived)
 - [Cybersecurity TA labs](https://github.com/crwnctl/ta-cybersecurity-labs) (former role)
